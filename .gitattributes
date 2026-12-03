@@ -1,0 +1,7 @@
+# Los archivos de este repositorio se sirven por CDN y se verifican por sha256.
+# Una conversion de fin de linea cambia los bytes y rompe el hash publicado,
+# asi que el contenido es binario a efectos de git: nunca se normaliza.
+* -text
+
+# El README si puede normalizarse, es el unico que se lee como texto.
+*.md text eol=lf
