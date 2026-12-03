@@ -1,0 +1,2083 @@
+{
+  "source": {
+    "name": "ambr.top (Project Amber)",
+    "url": "https://gi.yatta.moe/",
+    "license": "Datos del juego, agregados por la comunidad",
+    "upstream": "Datamine del juego",
+    "note": "Fuente UNICA. Verificada contra los 123 perfiles y las 252 armas del dataset anterior: coinciden al decimal. Se eligio sobre genshin-db porque da los stats base y las curvas de crecimiento directamente, cubre 279 armas frente a 255, incluye personajes recien salidos y responde mucho mas rapido."
+  },
+  "generatedAt": "2026-12-03",
+  "count": 138,
+  "entries": [
+    {
+      "id": 10000002,
+      "name": "Kamisato Ayaka",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1000.986,
+        "atk": 26.6266,
+        "def": 61.0266,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000003,
+      "name": "Jean",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1143.984,
+        "atk": 18.62,
+        "def": 59.83,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000006,
+      "name": "Lisa",
+      "element": "Electric",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 802.3761,
+        "atk": 19.41072,
+        "def": 48.069,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000014,
+      "name": "Barbara",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 820.6119,
+        "atk": 13.356,
+        "def": 56.0805,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000015,
+      "name": "Kaeya",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 975.6164,
+        "atk": 18.6984,
+        "def": 66.381,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000016,
+      "name": "Diluc",
+      "element": "Fire",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1010.5192,
+        "atk": 26.068,
+        "def": 61.0266,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000020,
+      "name": "Razor",
+      "element": "Electric",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1002.9701,
+        "atk": 19.5888,
+        "def": 62.9475,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000021,
+      "name": "Amber",
+      "element": "Fire",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 793.2582,
+        "atk": 18.6984,
+        "def": 50.358,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000022,
+      "name": "Venti",
+      "element": "Wind",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 819.8552,
+        "atk": 20.482,
+        "def": 52.0521,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000023,
+      "name": "Xiangling",
+      "element": "Fire",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 911.791,
+        "atk": 18.87648,
+        "def": 56.0805,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000024,
+      "name": "Beidou",
+      "element": "Electric",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1094.1492,
+        "atk": 18.87648,
+        "def": 54.36375,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000025,
+      "name": "Xingqiu",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 857.08356,
+        "atk": 16.9176,
+        "def": 63.51975,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000026,
+      "name": "Xiao",
+      "element": "Wind",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 991.4528,
+        "atk": 27.1852,
+        "def": 62.2232,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000027,
+      "name": "Ningguang",
+      "element": "Rock",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 820.6119,
+        "atk": 17.808,
+        "def": 48.069,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000029,
+      "name": "Klee",
+      "element": "Fire",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 800.7888,
+        "atk": 24.206,
+        "def": 47.864,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000030,
+      "name": "Zhongli",
+      "element": "Rock",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1143.984,
+        "atk": 19.551,
+        "def": 57.4368,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000031,
+      "name": "Fischl",
+      "element": "Electric",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 770.4634,
+        "atk": 20.4792,
+        "def": 49.78575,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000032,
+      "name": "Bennett",
+      "element": "Fire",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 1039.4418,
+        "atk": 16.0272,
+        "def": 64.66425,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000033,
+      "name": "Tartaglia",
+      "element": "Water",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 1020.0524,
+        "atk": 23.4612,
+        "def": 63.4198,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000034,
+      "name": "Noelle",
+      "element": "Rock",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1012.088,
+        "atk": 16.0272,
+        "def": 66.95325,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000035,
+      "name": "Qiqi",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 962.8532,
+        "atk": 22.344,
+        "def": 71.796,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000036,
+      "name": "Chongyun",
+      "element": "Ice",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 920.90894,
+        "atk": 18.6984,
+        "def": 54.36375,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000037,
+      "name": "Ganyu",
+      "element": "Ice",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 762.656,
+        "atk": 26.068,
+        "def": 49.0606,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000038,
+      "name": "Albedo",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1029.5856,
+        "atk": 19.551,
+        "def": 68.2062,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000039,
+      "name": "Diona",
+      "element": "Ice",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 802.3761,
+        "atk": 17.808,
+        "def": 50.358,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000041,
+      "name": "Mona",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 810.322,
+        "atk": 22.344,
+        "def": 50.8555,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000042,
+      "name": "Keqing",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1020.0524,
+        "atk": 25.137,
+        "def": 62.2232,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000043,
+      "name": "Sucrose",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 775.02234,
+        "atk": 14.2464,
+        "def": 58.94175,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000044,
+      "name": "Xinyan",
+      "element": "Fire",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 939.1447,
+        "atk": 20.83536,
+        "def": 66.95325,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000045,
+      "name": "Rosaria",
+      "element": "Ice",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1030.3239,
+        "atk": 20.12304,
+        "def": 59.514,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000046,
+      "name": "Hu Tao",
+      "element": "Fire",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1210.7164,
+        "atk": 8.2859,
+        "def": 68.2062,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000047,
+      "name": "Kaedehara Kazuha",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1039.1188,
+        "atk": 23.0888,
+        "def": 62.8215,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000048,
+      "name": "Yanfei",
+      "element": "Fire",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 784.14026,
+        "atk": 20.12304,
+        "def": 49.2135,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000049,
+      "name": "Yoimiya",
+      "element": "Fire",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 791.2556,
+        "atk": 25.137,
+        "def": 47.864,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000050,
+      "name": "Thoma",
+      "element": "Fire",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 866.2015,
+        "atk": 16.9176,
+        "def": 62.9475,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000051,
+      "name": "Eula",
+      "element": "Ice",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1029.5856,
+        "atk": 26.6266,
+        "def": 58.45391,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000052,
+      "name": "Raiden Shogun",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1004.79926,
+        "atk": 26.2542,
+        "def": 61.44541,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000053,
+      "name": "Sayu",
+      "element": "Wind",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 993.8522,
+        "atk": 20.4792,
+        "def": 62.432476,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000054,
+      "name": "Sangonomiya Kokomi",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1048.652,
+        "atk": 18.2476,
+        "def": 51.15465,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000055,
+      "name": "Gorou",
+      "element": "Rock",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 802.3761,
+        "atk": 15.31488,
+        "def": 54.36375,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000056,
+      "name": "Kujou Sara",
+      "element": "Electric",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 802.3761,
+        "atk": 16.38336,
+        "def": 52.647,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000057,
+      "name": "Arataki Itto",
+      "element": "Rock",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1000.986,
+        "atk": 17.689,
+        "def": 74.66784,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000058,
+      "name": "Yae Miko",
+      "element": "Electric",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 807.46204,
+        "atk": 26.4404,
+        "def": 44.2742,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000059,
+      "name": "Shikanoin Heizou",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 893.5552,
+        "atk": 18.87648,
+        "def": 57.33945,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000060,
+      "name": "Yelan",
+      "element": "Water",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 1124.9176,
+        "atk": 18.9924,
+        "def": 42.65879,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000061,
+      "name": "Kirara",
+      "element": "Grass",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 1021.20593,
+        "atk": 18.6984,
+        "def": 45.78,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000062,
+      "name": "Aloy",
+      "element": "Ice",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 848.4548,
+        "atk": 18.21036,
+        "def": 52.6504,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000063,
+      "name": "Shenhe",
+      "element": "Ice",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1011.47253,
+        "atk": 23.6474,
+        "def": 64.6164,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000064,
+      "name": "Yun Jin",
+      "element": "Rock",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 893.5552,
+        "atk": 16.0272,
+        "def": 61.5741,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000065,
+      "name": "Kuki Shinobu",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 1030.3239,
+        "atk": 17.808,
+        "def": 62.9475,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000066,
+      "name": "Kamisato Ayato",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1067.7184,
+        "atk": 23.275,
+        "def": 59.83,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000067,
+      "name": "Collei",
+      "element": "Grass",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 820.6119,
+        "atk": 16.73952,
+        "def": 50.358,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000068,
+      "name": "Dori",
+      "element": "Electric",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1039.4418,
+        "atk": 18.6984,
+        "def": 60.6585,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000069,
+      "name": "Tighnari",
+      "element": "Grass",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 844.64154,
+        "atk": 20.8544,
+        "def": 49.0606,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000070,
+      "name": "Nilou",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1182.1168,
+        "atk": 17.8752,
+        "def": 56.71884,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000071,
+      "name": "Cyno",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 972.3864,
+        "atk": 24.7646,
+        "def": 66.88994,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000072,
+      "name": "Candace",
+      "element": "Water",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000073,
+      "name": "Nahida",
+      "element": "Grass",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 806.5087,
+        "atk": 23.275,
+        "def": 49.0606,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000074,
+      "name": "Layla",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 930.0268,
+        "atk": 18.16416,
+        "def": 54.936,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000075,
+      "name": "Wanderer",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 791.2556,
+        "atk": 25.5094,
+        "def": 47.2657,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000076,
+      "name": "Faruzan",
+      "element": "Wind",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 802.3761,
+        "atk": 16.4724,
+        "def": 52.647,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000077,
+      "name": "Yaoyao",
+      "element": "Grass",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1030.3239,
+        "atk": 17.808,
+        "def": 62.9475,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000078,
+      "name": "Alhaitham",
+      "element": "Grass",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1039.1188,
+        "atk": 24.3922,
+        "def": 60.84711,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000079,
+      "name": "Dehya",
+      "element": "Fire",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1220.2496,
+        "atk": 20.6682,
+        "def": 48.88111,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000080,
+      "name": "Mika",
+      "element": "Ice",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1048.5597,
+        "atk": 18.6984,
+        "def": 59.800125,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000081,
+      "name": "Kaveh",
+      "element": "Grass",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1002.9701,
+        "atk": 19.5888,
+        "def": 62.9475,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000082,
+      "name": "Baizhu",
+      "element": "Grass",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1039.1188,
+        "atk": 14.9891,
+        "def": 38.8895,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000083,
+      "name": "Lynette",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 1039.4418,
+        "atk": 19.41072,
+        "def": 59.685677,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000084,
+      "name": "Lyney",
+      "element": "Fire",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 857.988,
+        "atk": 24.7646,
+        "def": 41.881,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000085,
+      "name": "Freminet",
+      "element": "Ice",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 1012.088,
+        "atk": 21.3696,
+        "def": 59.39955,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000086,
+      "name": "Wriothesley",
+      "element": "Ice",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1058.1852,
+        "atk": 24.206,
+        "def": 59.41119,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000087,
+      "name": "Neuvillette",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1143.984,
+        "atk": 16.21802,
+        "def": 44.8725,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000088,
+      "name": "Charlotte",
+      "element": "Ice",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 902.6731,
+        "atk": 14.51352,
+        "def": 45.78,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000089,
+      "name": "Furina",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1191.65,
+        "atk": 18.9924,
+        "def": 54.14615,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000090,
+      "name": "Chevreuse",
+      "element": "Fire",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1002.9701,
+        "atk": 16.20528,
+        "def": 50.70135,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000091,
+      "name": "Navia",
+      "element": "Rock",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 984.77954,
+        "atk": 27.3714,
+        "def": 61.74456,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000092,
+      "name": "Gaming",
+      "element": "Fire",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 957.38055,
+        "atk": 25.28736,
+        "def": 58.94175,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000093,
+      "name": "Xianyun",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 810.322,
+        "atk": 26.068,
+        "def": 44.57335,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000094,
+      "name": "Chiori",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 890.4009,
+        "atk": 25.137,
+        "def": 74.1892,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000095,
+      "name": "Sigewinne",
+      "element": "Water",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 1039.1188,
+        "atk": 14.9891,
+        "def": 38.8895,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000096,
+      "name": "Arlecchino",
+      "element": "Fire",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1020.0524,
+        "atk": 26.6266,
+        "def": 59.53085,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000097,
+      "name": "Sethos",
+      "element": "Electric",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 820.6119,
+        "atk": 19.05456,
+        "def": 46.9245,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000098,
+      "name": "Clorinde",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1008.61255,
+        "atk": 26.2542,
+        "def": 61.0266,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000099,
+      "name": "Emilie",
+      "element": "Grass",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1056.2786,
+        "atk": 26.068,
+        "def": 56.8385,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000100,
+      "name": "Kachina",
+      "element": "Rock",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 989.2932,
+        "atk": 18.16416,
+        "def": 66.438225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000101,
+      "name": "Kinich",
+      "element": "Grass",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1000.986,
+        "atk": 25.8818,
+        "def": 62.40269,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000102,
+      "name": "Mualani",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1182.1168,
+        "atk": 14.1512,
+        "def": 44.39386,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000103,
+      "name": "Xilonen",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 965.71313,
+        "atk": 21.413,
+        "def": 72.3943,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000104,
+      "name": "Chasca",
+      "element": "Wind",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 762.656,
+        "atk": 26.999,
+        "def": 47.864,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000105,
+      "name": "Ororon",
+      "element": "Electric",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 775.02234,
+        "atk": 20.4792,
+        "def": 49.2135,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000106,
+      "name": "Mavuika",
+      "element": "Fire",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 977.153,
+        "atk": 27.93,
+        "def": 61.6249,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000107,
+      "name": "Citlali",
+      "element": "Ice",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 905.654,
+        "atk": 9.8686,
+        "def": 59.41119,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000108,
+      "name": "Lan Yan",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 775.02234,
+        "atk": 21.01344,
+        "def": 48.64125,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000109,
+      "name": "Yumemizuki Mizuki",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 991.4528,
+        "atk": 16.758,
+        "def": 58.93255,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000110,
+      "name": "Iansan",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 893.5552,
+        "atk": 21.54768,
+        "def": 53.505375,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000111,
+      "name": "Varesa",
+      "element": "Electric",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 988.59283,
+        "atk": 27.7438,
+        "def": 60.84711,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000112,
+      "name": "Escoffier",
+      "element": "Ice",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1039.1188,
+        "atk": 26.999,
+        "def": 56.95816,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000113,
+      "name": "Ifa",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 845.2303,
+        "atk": 14.95872,
+        "def": 50.758575,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000114,
+      "name": "Skirk",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 966.6665,
+        "atk": 27.93,
+        "def": 62.76167,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000115,
+      "name": "Dahlia",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 1048.5597,
+        "atk": 15.84912,
+        "def": 46.9245,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000116,
+      "name": "Ineffa",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 981.9196,
+        "atk": 25.6956,
+        "def": 64.43691,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000117,
+      "name": "Manekin",
+      "element": null,
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000118,
+      "name": "Manekina",
+      "element": null,
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000119,
+      "name": "Lauma",
+      "element": "Grass",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 829.3884,
+        "atk": 19.84892,
+        "def": 52.0521,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000120,
+      "name": "Flins",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 972.3864,
+        "atk": 27.3714,
+        "def": 62.94116,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000121,
+      "name": "Aino",
+      "element": "Water",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 4,
+      "base": {
+        "hp": 939.1447,
+        "atk": 20.30112,
+        "def": 50.93025,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000122,
+      "name": "Nefer",
+      "element": "Grass",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 988.9742,
+        "atk": 26.8128,
+        "def": 62.2232,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000123,
+      "name": "Durin",
+      "element": "Fire",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 967.6198,
+        "atk": 26.999,
+        "def": 64.0181,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000124,
+      "name": "Jahoda",
+      "element": "Wind",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 4,
+      "base": {
+        "hp": 808.7586,
+        "atk": 18.6984,
+        "def": 48.64125,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000125,
+      "name": "Columbina",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1143.984,
+        "atk": 7.448,
+        "def": 40.0861,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000126,
+      "name": "Zibai",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1005.7526,
+        "atk": 17.5028,
+        "def": 74.48835,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000127,
+      "name": "Illuga",
+      "element": "Rock",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1002.9701,
+        "atk": 16.0272,
+        "def": 68.2122,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000128,
+      "name": "Varka",
+      "element": "Wind",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 981.9196,
+        "atk": 27.4645,
+        "def": 61.92405,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000129,
+      "name": "Lohen",
+      "element": "Ice",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 5,
+      "base": {
+        "hp": 1000.986,
+        "atk": 26.8128,
+        "def": 61.0266,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000130,
+      "name": "Linnea",
+      "element": "Rock",
+      "weaponType": "WEAPON_BOW",
+      "rarity": 5,
+      "base": {
+        "hp": 770.28253,
+        "atk": 11.172,
+        "def": 70.5994,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000131,
+      "name": "Nicole",
+      "element": "Fire",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 810.322,
+        "atk": 26.6266,
+        "def": 43.79556,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000132,
+      "name": "Prune",
+      "element": "Wind",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 4,
+      "base": {
+        "hp": 811.494,
+        "atk": 18.52032,
+        "def": 48.64125,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000133,
+      "name": "Sandrone",
+      "element": "Ice",
+      "weaponType": "WEAPON_CLAYMORE",
+      "rarity": 5,
+      "base": {
+        "hp": 1029.5856,
+        "atk": 26.6266,
+        "def": 58.57357,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000136,
+      "name": "Mitya",
+      "element": "Electric",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 905.654,
+        "atk": 20.482,
+        "def": 61.6249,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000137,
+      "name": "Valeriy",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 4,
+      "base": {
+        "hp": 838.8477,
+        "atk": 21.3696,
+        "def": 58.94175,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000140,
+      "name": "Vodyanitsa",
+      "element": "Water",
+      "weaponType": "WEAPON_CATALYST",
+      "rarity": 5,
+      "base": {
+        "hp": 1153.5172,
+        "atk": 8.379,
+        "def": 37.6929,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000143,
+      "name": "Vesna",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1032.4456,
+        "atk": 27.5576,
+        "def": 56.8385,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": 10000148,
+      "name": "Alyosha",
+      "element": "Electric",
+      "weaponType": "WEAPON_POLE",
+      "rarity": 4,
+      "base": {
+        "hp": 1002.9701,
+        "atk": 22.26,
+        "def": 58.94175,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": 10000150,
+      "name": "Odette",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 1010.5192,
+        "atk": 26.068,
+        "def": 61.26592,
+        "curve_hp": "GROW_CURVE_HP_S5",
+        "curve_atk": "GROW_CURVE_ATTACK_S5",
+        "curve_def": "GROW_CURVE_HP_S5"
+      }
+    },
+    {
+      "id": "10000005-pyro",
+      "name": "Traveler",
+      "element": "Fire",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-hydro",
+      "name": "Traveler",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-anemo",
+      "name": "Traveler",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-cryo",
+      "name": "Traveler",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-geo",
+      "name": "Traveler",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-electro",
+      "name": "Traveler",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000005-dendro",
+      "name": "Traveler",
+      "element": "Grass",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-pyro",
+      "name": "Traveler",
+      "element": "Fire",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-hydro",
+      "name": "Traveler",
+      "element": "Water",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-anemo",
+      "name": "Traveler",
+      "element": "Wind",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-cryo",
+      "name": "Traveler",
+      "element": "Ice",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-geo",
+      "name": "Traveler",
+      "element": "Rock",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-electro",
+      "name": "Traveler",
+      "element": "Electric",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    },
+    {
+      "id": "10000007-dendro",
+      "name": "Traveler",
+      "element": "Grass",
+      "weaponType": "WEAPON_SWORD_ONE_HAND",
+      "rarity": 5,
+      "base": {
+        "hp": 911.791,
+        "atk": 17.808,
+        "def": 57.225,
+        "curve_hp": "GROW_CURVE_HP_S4",
+        "curve_atk": "GROW_CURVE_ATTACK_S4",
+        "curve_def": "GROW_CURVE_HP_S4"
+      }
+    }
+  ]
+}

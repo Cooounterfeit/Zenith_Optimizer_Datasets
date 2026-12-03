@@ -5,60 +5,52 @@
     "not": "No es configuracion de la app ni de la plantilla. La plantilla solo enlaza los .json resultantes por URL."
   },
   "source": {
-    "name": "genshin-db",
-    "url": "https://github.com/theBowja/genshin-db",
-    "license": "MIT",
-    "upstream": "GenshinData (datamine del juego)",
-    "note": "Datos del juego, no de otro optimizador. Un optimizador de referencia se usa solo para estudiar comportamiento."
+    "name": "ambr.top (Project Amber)",
+    "url": "https://gi.yatta.moe/",
+    "license": "Datos del juego, agregados por la comunidad",
+    "upstream": "Datamine del juego",
+    "note": "Fuente UNICA. Verificada contra los 123 perfiles y las 252 armas del dataset anterior: coinciden al decimal. Se eligio sobre genshin-db porque da los stats base y las curvas de crecimiento directamente, cubre 279 armas frente a 255, incluye personajes recien salidos y responde mucho mas rapido."
   },
   "fetch": {
-    "talents": "https://genshin-db-api.vercel.app/api/v5/talents?query=names&matchCategories=true&verboseCategories=true",
-    "constellations": "https://genshin-db-api.vercel.app/api/v5/constellations?query=names&matchCategories=true&verboseCategories=true",
-    "artifacts": "https://genshin-db-api.vercel.app/api/v5/artifacts?query=names&matchCategories=true&verboseCategories=true",
-    "weapons": "https://genshin-db-api.vercel.app/api/v5/weapons?query=names&matchCategories=true&verboseCategories=true"
-  },
-  "map": {
-    "talents": {
-      "name": "name",
-      "abilities": {
-        "normal": "combat1",
-        "skill": "combat2",
-        "burst": "combat3"
-      },
-      "labelsField": "attributes.labels",
-      "valuesField": "attributes.parameters"
+    "characters": {
+      "list": "https://gi.yatta.moe/api/v2/en/avatar",
+      "detail": "https://gi.yatta.moe/api/v2/en/avatar/{id}"
     },
-    "constellations": {
-      "name": "name",
-      "levels": {
-        "c1": "c1",
-        "c2": "c2",
-        "c3": "c3",
-        "c4": "c4",
-        "c5": "c5",
-        "c6": "c6"
-      }
+    "weapons": {
+      "list": "https://gi.yatta.moe/api/v2/en/weapon",
+      "detail": "https://gi.yatta.moe/api/v2/en/weapon/{id}"
     },
     "artifacts": {
+      "list": "https://gi.yatta.moe/api/v2/en/reliquary",
+      "detail": "https://gi.yatta.moe/api/v2/en/reliquary/{id}"
+    }
+  },
+  "map": {
+    "characters": {
       "name": "name",
-      "rarity": "rarityList",
-      "bonuses": { "two": "effect2Pc", "four": "effect4Pc" },
-      "pieces": {
-        "flower": "flower",
-        "plume": "plume",
-        "sands": "sands",
-        "goblet": "goblet",
-        "circlet": "circlet"
-      }
+      "base": {
+        "hp": "FIGHT_PROP_BASE_HP",
+        "atk": "FIGHT_PROP_BASE_ATTACK",
+        "def": "FIGHT_PROP_BASE_DEFENSE"
+      },
+      "talents": {
+        "normal": "0",
+        "skill": "1",
+        "burst": "3"
+      },
+      "passives": ["4", "5", "6"],
+      "constellations": true
     },
     "weapons": {
       "name": "name",
-      "rarity": "rarity",
-      "type": "weaponText",
-      "baseAtk": "baseAtkValue",
-      "mainStat": { "type": "mainStatType", "text": "mainStatText" },
-      "effectName": "effectName",
-      "refinements": { "from": "r1", "to": "r5" }
+      "rarity": "rank",
+      "baseAtk": "FIGHT_PROP_BASE_ATTACK",
+      "mainStatFrom": "FIGHT_PROP_BASE_ATTACK"
+    },
+    "artifacts": {
+      "name": "name",
+      "rarity": "levelList",
+      "bonuses": "affixList"
     }
   }
 }
