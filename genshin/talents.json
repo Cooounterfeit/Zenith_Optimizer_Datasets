@@ -6,7 +6,7 @@
     "upstream": "Datamine del juego",
     "note": "Fuente UNICA. Verificada contra los 123 perfiles y las 252 armas del dataset anterior: coinciden al decimal. Se eligio sobre genshin-db porque da los stats base y las curvas de crecimiento directamente, cubre 279 armas frente a 255, incluye personajes recien salidos y responde mucho mas rapido."
   },
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "count": 138,
   "entries": [
     {
@@ -319,6 +319,136 @@
                 10,
                 10,
                 10
+              ]
+            }
+          ]
+        },
+        "burst": {
+          "name": "Kamisato Art: Soumetsu",
+          "params": [
+            {
+              "id": "Cutting DMG",
+              "param": "param1",
+              "unit": "percent",
+              "format": "P",
+              "template": "{param1:P}",
+              "index": 0,
+              "values": [
+                1.123,
+                1.207225,
+                1.29145,
+                1.40375,
+                1.487975,
+                1.5722,
+                1.6845,
+                1.7968,
+                1.9091,
+                2.0214,
+                2.1337,
+                2.246,
+                2.386375,
+                2.52675,
+                2.667125
+              ]
+            },
+            {
+              "id": "Bloom DMG",
+              "param": "param2",
+              "unit": "percent",
+              "format": "P",
+              "template": "{param2:P}",
+              "index": 1,
+              "values": [
+                1.6845,
+                1.810837,
+                1.937175,
+                2.105625,
+                2.231962,
+                2.3583,
+                2.52675,
+                2.6952,
+                2.86365,
+                3.0321,
+                3.20055,
+                3.369,
+                3.579562,
+                3.790125,
+                4.000687
+              ]
+            },
+            {
+              "id": "Duration",
+              "param": "param3",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param3:F1}s",
+              "index": 2,
+              "values": [
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "id": "CD",
+              "param": "param4",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param4:F1}s",
+              "index": 3,
+              "values": [
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20,
+                20
+              ]
+            },
+            {
+              "id": "Energy Cost",
+              "param": "param5",
+              "unit": "flat",
+              "format": "I",
+              "template": "{param5:I}",
+              "index": 4,
+              "values": [
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80,
+                80
               ]
             }
           ]
@@ -14139,6 +14269,161 @@
                 12,
                 12,
                 12
+              ]
+            }
+          ]
+        },
+        "burst": {
+          "name": "Stellaris Phantasm",
+          "params": [
+            {
+              "id": "Illusory Bubble Duration",
+              "param": "param1",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param1:F1}s",
+              "index": 0,
+              "values": [
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8,
+                8
+              ]
+            },
+            {
+              "id": "Illusory Bubble Explosion DMG",
+              "param": "param2",
+              "unit": "percent",
+              "format": "P",
+              "template": "{param2:P}",
+              "index": 1,
+              "values": [
+                4.424,
+                4.7558,
+                5.0876,
+                5.53,
+                5.8618,
+                6.1936,
+                6.636,
+                7.0784,
+                7.5208,
+                7.9632,
+                8.4056,
+                8.848,
+                9.401,
+                9.954,
+                10.507
+              ]
+            },
+            {
+              "id": "DMG Bonus",
+              "param": "param10",
+              "unit": "percent",
+              "format": "P",
+              "template": "{param10:P}",
+              "index": 9,
+              "values": [
+                0.42,
+                0.44,
+                0.46,
+                0.48,
+                0.5,
+                0.52,
+                0.54,
+                0.56,
+                0.58,
+                0.6,
+                0.6,
+                0.6,
+                0.6,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "id": "Omen Duration",
+              "param": "param4",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param4:F1}s",
+              "index": 3,
+              "values": [
+                4,
+                4,
+                4,
+                4.5,
+                4.5,
+                4.5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "id": "CD",
+              "param": "param5",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param5:F1}s",
+              "index": 4,
+              "values": [
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15
+              ]
+            },
+            {
+              "id": "Energy Cost",
+              "param": "param6",
+              "unit": "flat",
+              "format": "I",
+              "template": "{param6:I}",
+              "index": 5,
+              "values": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
               ]
             }
           ]
@@ -51556,6 +51841,136 @@
               ]
             }
           ]
+        },
+        "burst": {
+          "name": "Dark Voices Echo",
+          "params": [
+            {
+              "id": "Ritual DMG",
+              "param": "param1",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param1:F1P}",
+              "index": 0,
+              "values": [
+                1.74384,
+                1.874628,
+                2.005416,
+                2.1798,
+                2.310588,
+                2.441376,
+                2.61576,
+                2.790144,
+                2.964528,
+                3.138912,
+                3.313296,
+                3.48768,
+                3.70566,
+                3.92364,
+                4.14162
+              ]
+            },
+            {
+              "id": "Soundwave Collision DMG",
+              "param": "param2",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param2:F1P}",
+              "index": 1,
+              "values": [
+                0.332,
+                0.3569,
+                0.3818,
+                0.415,
+                0.4399,
+                0.4648,
+                0.498,
+                0.5312,
+                0.5644,
+                0.5976,
+                0.6308,
+                0.664,
+                0.7055,
+                0.747,
+                0.7885
+              ]
+            },
+            {
+              "id": "Duration",
+              "param": "param3",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param3:F1}s",
+              "index": 2,
+              "values": [
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9,
+                9
+              ]
+            },
+            {
+              "id": "CD",
+              "param": "param4",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param4:F1}s",
+              "index": 3,
+              "values": [
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15
+              ]
+            },
+            {
+              "id": "Energy Cost",
+              "param": "param5",
+              "unit": "flat",
+              "format": "I",
+              "template": "{param5:I}",
+              "index": 4,
+              "values": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
+              ]
+            }
+          ]
         }
       }
     },
@@ -52765,6 +53180,161 @@
                 16,
                 16,
                 16
+              ]
+            }
+          ]
+        },
+        "burst": {
+          "name": "Edict of Entwined Splendor",
+          "params": [
+            {
+              "id": "Ice Storm DMG",
+              "param": "param1",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param1:F1P}",
+              "index": 0,
+              "values": [
+                5.376,
+                5.7792,
+                6.1824,
+                6.72,
+                7.1232,
+                7.5264,
+                8.064,
+                8.6016,
+                9.1392,
+                9.6768,
+                10.2144,
+                10.752,
+                11.424,
+                12.096,
+                12.768
+              ]
+            },
+            {
+              "id": "Ice Storm Nightsoul Point Gain",
+              "param": "param3",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param3:F1}",
+              "index": 2,
+              "values": [
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24,
+                24
+              ]
+            },
+            {
+              "id": "Spiritvessel Skull DMG",
+              "param": "param2",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param2:F1P}",
+              "index": 1,
+              "values": [
+                1.344,
+                1.4448,
+                1.5456,
+                1.68,
+                1.7808,
+                1.8816,
+                2.016,
+                2.1504,
+                2.2848,
+                2.4192,
+                2.5536,
+                2.688,
+                2.856,
+                3.024,
+                3.192
+              ]
+            },
+            {
+              "id": "Spiritvessel Skull Nightsoul Point Gain",
+              "param": "param4",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param4:F1}",
+              "index": 3,
+              "values": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "id": "CD",
+              "param": "param5",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param5:F1}s",
+              "index": 4,
+              "values": [
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15
+              ]
+            },
+            {
+              "id": "Energy Cost",
+              "param": "param6",
+              "unit": "flat",
+              "format": "I",
+              "template": "{param6:I}",
+              "index": 5,
+              "values": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
               ]
             }
           ]
@@ -70915,6 +71485,111 @@
                 18,
                 18,
                 18
+              ]
+            }
+          ]
+        },
+        "burst": {
+          "name": "For the Tsaritsa!",
+          "params": [
+            {
+              "id": "Spirit Blade DMG",
+              "param": "param1",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param1:F1P}",
+              "index": 0,
+              "values": [
+                2.632,
+                2.8294,
+                3.0268,
+                3.29,
+                3.4874,
+                3.6848,
+                3.948,
+                4.2112,
+                4.4744,
+                4.7376,
+                5.0008,
+                5.264,
+                5.593,
+                5.922,
+                6.251
+              ]
+            },
+            {
+              "id": "Spirit Blade Stellar Swirl DMG",
+              "param": "param2",
+              "unit": "percent",
+              "format": "F1P",
+              "template": "{param2:F1P}",
+              "index": 1,
+              "values": [
+                2.632,
+                2.8294,
+                3.0268,
+                3.29,
+                3.4874,
+                3.6848,
+                3.948,
+                4.2112,
+                4.4744,
+                4.7376,
+                5.0008,
+                5.264,
+                5.593,
+                5.922,
+                6.251
+              ]
+            },
+            {
+              "id": "CD",
+              "param": "param3",
+              "unit": "flat",
+              "format": "F1",
+              "template": "{param3:F1}s",
+              "index": 2,
+              "values": [
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15,
+                15
+              ]
+            },
+            {
+              "id": "Energy Cost",
+              "param": "param4",
+              "unit": "flat",
+              "format": "I",
+              "template": "{param4:I}",
+              "index": 3,
+              "values": [
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60,
+                60
               ]
             }
           ]

@@ -1,0 +1,2284 @@
+{
+  "about": {
+    "what": "Bonos de pasiva de arma: a que estadistica va cada uno y cuanto da por refinamiento.",
+    "source": "genshin-optimizer (formulas)",
+    "why": "Unico dato que ambr no publica de forma utilizable: da el texto, no la traduccion a estadisticas.",
+    "not": "No es una fuente de datos general. Nada mas de este proyecto sale de ahi.",
+    "verified": "107 de 110 bonos mencionan su stat en el texto de ambr; 108 contienen el valor de R1."
+  },
+  "count": 145,
+  "rules": 192,
+  "entries": {
+    "Akuoumaru": [
+      {
+        "porCarga": true,
+        "statId": "dmg_burst_",
+        "values": [
+          0.1,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "AmosBow": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ],
+        "label": "Strong-Willed"
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ],
+        "label": "Strong-Willed"
+      }
+    ],
+    "BalladOfTheBoundlessBlue": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "dmg_charged_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "BalladOfTheFjords": [
+      {
+        "statId": "eleMas",
+        "values": [
+          120,
+          150,
+          180,
+          210,
+          240
+        ]
+      }
+    ],
+    "BlackTassel": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "BlackcliffLongsword": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "BlackcliffPole": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "BloodtaintedGreatsword": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "CalamityOfEshu": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "Cloudforged": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "CoolSteel": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "DarkIronSword": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          50
+        ]
+      }
+    ],
+    "Deathmatch": [
+      {
+        "statId": "atk_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      },
+      {
+        "statId": "def_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "DodocoTales": [
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "atk_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "DragonsBane": [
+      {
+        "cond": "vsHydroPyro",
+        "statId": "pyro_dmg_",
+        "values": [
+          20,
+          24,
+          28,
+          32,
+          36
+        ],
+        "label": "Bane of Flame and Water"
+      }
+    ],
+    "EarthShaker": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "EmeraldOrb": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "EtherlightSpindlelute": [
+      {
+        "statId": "eleMas",
+        "values": [
+          100,
+          125,
+          150,
+          175,
+          200
+        ]
+      }
+    ],
+    "ExaiphanesBlade": [
+      {
+        "statId": "atk_",
+        "values": [
+          16,
+          20,
+          24,
+          32,
+          40
+        ]
+      },
+      {
+        "statId": "critDMG_",
+        "values": [
+          0,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "FadingTwilight": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "FerrousShadow": [
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    ],
+    "FesteringDesire": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "FlameForgedInsight": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      }
+    ],
+    "FootprintOfTheRainbow": [
+      {
+        "statId": "def_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "HarbingerOfDawn": [
+      {
+        "statId": "critRate_",
+        "values": [
+          14,
+          17.5,
+          21,
+          24.5,
+          28
+        ]
+      }
+    ],
+    "IbisPiercer": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "IronSting": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "KatsuragikiriNagamasa": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "KitainCrossSpear": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "LionsRoar": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          20,
+          24,
+          28,
+          32,
+          36
+        ]
+      }
+    ],
+    "LumidouceElegy": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          18,
+          23,
+          28,
+          33,
+          38
+        ]
+      }
+    ],
+    "LuxuriousSeaLord": [
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "MagicGuide": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "MailedFlower": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          48,
+          60,
+          72,
+          84,
+          96
+        ]
+      }
+    ],
+    "MissiveWindspear": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          48,
+          60,
+          72,
+          84,
+          96
+        ]
+      }
+    ],
+    "MitternachtsWaltz": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "MouunsMoon": [
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          0.1,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "OathswornEye": [
+      {
+        "statId": "enerRech_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "PortablePowerSaw": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "PrimordialJadeWingedSpear": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          3.2,
+          3.9,
+          4.6,
+          5.3,
+          6
+        ]
+      }
+    ],
+    "PrototypeCrescent": [
+      {
+        "statId": "atk_",
+        "values": [
+          36,
+          45,
+          54,
+          63,
+          72
+        ]
+      }
+    ],
+    "PrototypeRancour": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "def_",
+        "values": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "Rainslasher": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          20,
+          24,
+          28,
+          32,
+          36
+        ]
+      }
+    ],
+    "RavenBow": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "RingOfYaxche": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1
+        ]
+      }
+    ],
+    "Rust": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ],
+        "label": "Rapid Firing"
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          -10,
+          -10,
+          -10,
+          -10,
+          -10
+        ],
+        "label": "charged penalty"
+      }
+    ],
+    "SacrificialJade": [
+      {
+        "statId": "hp_",
+        "values": [
+          32,
+          40,
+          48,
+          56,
+          64
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "ScionOfTheBlazingSun": [
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          28,
+          35,
+          42,
+          49,
+          56
+        ]
+      }
+    ],
+    "SerpentSpine": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "SilverLight": [
+      {
+        "statId": "eleMas",
+        "values": [
+          52,
+          65,
+          78,
+          91,
+          104
+        ]
+      }
+    ],
+    "SkyriderGreatsword": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "SkyriderSword": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "SolarPearl": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "TalkingStick": [
+      {
+        "statId": "atk_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "TamayurateiNoOhanashi": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "TheBell": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "TheBlackSword": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "TheCatch": [
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "TheDockhandsAssistant": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "TheFirstGreatMagic": [
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "TheStringless": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ],
+        "label": "Arrowless Song"
+      },
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ],
+        "label": "Arrowless Song"
+      }
+    ],
+    "TheWidsith": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          240,
+          300,
+          360,
+          420,
+          480
+        ]
+      }
+    ],
+    "TomeOfTheEternalFlow": [
+      {
+        "porCarga": true,
+        "statId": "dmg_charged_",
+        "values": [
+          14,
+          18,
+          22,
+          26,
+          30
+        ]
+      }
+    ],
+    "ToukabouShigure": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "TwinNephrite": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      }
+    ],
+    "UltimateOverlordsMegaMagicSword": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          1,
+          1.3,
+          1.5,
+          1.8,
+          2
+        ]
+      }
+    ],
+    "Verdict": [
+      {
+        "porCarga": true,
+        "statId": "dmg_skill_",
+        "values": [
+          18,
+          22.5,
+          27,
+          31.5,
+          36
+        ]
+      }
+    ],
+    "WavebreakersFin": [
+      {
+        "porCarga": true,
+        "statId": "dmg_burst_",
+        "values": [
+          0.1,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "WhiteTassel": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "Whiteblind": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "def_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "WindblumeOde": [
+      {
+        "statId": "atk_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "WineAndSong": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "WolfFang": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "RoyalLongsword": [
+      {
+        "porCarga": true,
+        "statId": "critRate_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "TheAlleyFlash": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "FinaleOfTheDeep": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "FleuveCendreFerryman": [
+      {
+        "statId": "enerRech_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "FluteOfEzpitzal": [
+      {
+        "statId": "def_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "SerenitysCall": [
+      {
+        "statId": "hp_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "MoonweaversDawn": [
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "Emberwell": [
+      {
+        "statId": "atk_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "NewBough": [
+      {
+        "statId": "atk_",
+        "values": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "HaranGeppakuFutsu": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "SplendorOfTranquilWaters": [
+      {
+        "porCarga": true,
+        "statId": "dmg_skill_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "statId": "hp_",
+        "values": [
+          14,
+          17.5,
+          21,
+          24.5,
+          28
+        ]
+      }
+    ],
+    "UrakuMisugiri": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "Absolution": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "PeakPatrolSong": [
+      {
+        "porCarga": true,
+        "statId": "def_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "Azurelight": [
+      {
+        "statId": "atk_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      },
+      {
+        "statId": "critDMG_",
+        "values": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    ],
+    "WhitelakeFrostfeather": [
+      {
+        "statId": "atk_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "BeyondTheChrysalis": [
+      {
+        "statId": "critDMG_",
+        "values": [
+          56,
+          72,
+          88,
+          104,
+          120
+        ]
+      }
+    ],
+    "RoyalGreatsword": [
+      {
+        "porCarga": true,
+        "statId": "critRate_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "BlackcliffSlasher": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "TidalShadow": [
+      {
+        "statId": "atk_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "FruitfulHook": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_plunge_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "MasterKey": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      }
+    ],
+    "BladeOfAtonement": [
+      {
+        "statId": "atk_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          64,
+          80,
+          96,
+          112,
+          128
+        ]
+      }
+    ],
+    "BeaconOfTheReedSea": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "hp_",
+        "values": [
+          32,
+          40,
+          48,
+          56,
+          64
+        ]
+      }
+    ],
+    "AThousandBlazingSuns": [
+      {
+        "statId": "atk_",
+        "values": [
+          28,
+          35,
+          42,
+          49,
+          56
+        ]
+      },
+      {
+        "statId": "critDMG_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "GestOfTheMightyWolf": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          7.5,
+          9.5,
+          11.5,
+          13.5,
+          15.5
+        ]
+      }
+    ],
+    "ATeaspoonOfTranscendence": [
+      {
+        "statId": "atk_",
+        "values": [
+          28,
+          35,
+          42,
+          49,
+          56
+        ]
+      }
+    ],
+    "PrototypeStarglitter": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "dmg_charged_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "RoyalSpear": [
+      {
+        "porCarga": true,
+        "statId": "critRate_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "ProspectorsDrill": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "MountainBracingBolt": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "SacrificersStaff": [
+      {
+        "statId": "atk_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "statId": "enerRech_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "Frostbreath": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "SongOfTheVigil": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "CalamityQueller": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          3.2,
+          4,
+          4.8,
+          5.6,
+          6.4
+        ]
+      }
+    ],
+    "EngulfingLightning": [
+      {
+        "statId": "enerRech_",
+        "values": [
+          35,
+          40,
+          45,
+          50,
+          55
+        ]
+      }
+    ],
+    "SymphonistOfScents": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "FracturedHalo": [
+      {
+        "statId": "atk_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "BloodsoakedRuins": [
+      {
+        "statId": "critDMG_",
+        "values": [
+          28,
+          35,
+          42,
+          49,
+          56
+        ]
+      }
+    ],
+    "RoyalGrimoire": [
+      {
+        "porCarga": true,
+        "statId": "critRate_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "BlackcliffAgate": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "FruitOfFulfillment": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          24,
+          27,
+          30,
+          33,
+          36
+        ]
+      }
+    ],
+    "DawningFrost": [
+      {
+        "statId": "eleMas",
+        "values": [
+          72,
+          90,
+          108,
+          126,
+          144
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          48,
+          60,
+          72,
+          84,
+          96
+        ]
+      }
+    ],
+    "ClashOfKings": [
+      {
+        "statId": "atk_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          100,
+          125,
+          150,
+          175,
+          200
+        ]
+      }
+    ],
+    "EchoesOfTheHeart": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      }
+    ],
+    "KagurasVerity": [
+      {
+        "porCarga": true,
+        "statId": "dmg_skill_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "AThousandFloatingDreams": [
+      {
+        "statId": "eleMas",
+        "values": [
+          32,
+          40,
+          48,
+          56,
+          64
+        ]
+      }
+    ],
+    "CashflowSupervision": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "dmg_charged_",
+        "values": [
+          14,
+          17.5,
+          21,
+          24.5,
+          28
+        ]
+      }
+    ],
+    "SurfsUp": [
+      {
+        "porCarga": true,
+        "statId": "dmg_normal_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "SunnyMorningSleepIn": [
+      {
+        "statId": "eleMas",
+        "values": [
+          120,
+          150,
+          180,
+          210,
+          240
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          96,
+          120,
+          144,
+          168,
+          192
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          32,
+          40,
+          48,
+          56,
+          64
+        ]
+      }
+    ],
+    "NightweaversLookingGlass": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      }
+    ],
+    "ReliquaryOfTruth": [
+      {
+        "statId": "critDMG_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          80,
+          100,
+          120,
+          140,
+          160
+        ]
+      }
+    ],
+    "NocturnesCurtainCall": [
+      {
+        "statId": "hp_",
+        "values": [
+          14,
+          16,
+          18,
+          20,
+          22
+        ]
+      }
+    ],
+    "StarsealedEdict": [
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          48,
+          60,
+          72,
+          84,
+          96
+        ]
+      },
+      {
+        "porCarga": true,
+        "statId": "eleMas",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "RoyalBow": [
+      {
+        "porCarga": true,
+        "statId": "critRate_",
+        "values": [
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "CompoundBow": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "BlackcliffWarbow": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "AlleyHunter": [
+      {
+        "porCarga": true,
+        "statId": "allDmg_",
+        "values": [
+          2,
+          2.5,
+          3,
+          3.5,
+          4
+        ]
+      }
+    ],
+    "Hamayumi": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "KingsSquire": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          80,
+          100,
+          120,
+          140
+        ]
+      }
+    ],
+    "SongOfStillness": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          16,
+          20,
+          24,
+          28,
+          32
+        ]
+      }
+    ],
+    "RangeGauge": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "FlowerWreathedFeathers": [
+      {
+        "statId": "dmg_charged_",
+        "values": [
+          6,
+          7.5,
+          9,
+          10.5,
+          12
+        ]
+      }
+    ],
+    "ChainBreaker": [
+      {
+        "porCarga": true,
+        "statId": "atk_",
+        "values": [
+          4.8,
+          6,
+          7.2,
+          8.4,
+          9.6
+        ]
+      }
+    ],
+    "SnareHook": [
+      {
+        "statId": "eleMas",
+        "values": [
+          60,
+          75,
+          90,
+          105,
+          120
+        ]
+      }
+    ],
+    "RainbowSerpentsRainBow": [
+      {
+        "statId": "atk_",
+        "values": [
+          28,
+          35,
+          42,
+          49,
+          56
+        ]
+      }
+    ],
+    "JadeVista": [
+      {
+        "statId": "atk_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "eleMas",
+        "values": [
+          64,
+          80,
+          96,
+          112,
+          128
+        ]
+      }
+    ],
+    "CovenantOfFrostAndSnow": [
+      {
+        "statId": "eleMas",
+        "values": [
+          120,
+          150,
+          180,
+          210,
+          240
+        ]
+      }
+    ],
+    "PolarStar": [
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      },
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ]
+      }
+    ],
+    "AquaSimulacra": [
+      {
+        "statId": "allDmg_",
+        "values": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    ],
+    "AstralVulturesCrimsonPlumage": [
+      {
+        "statId": "atk_",
+        "values": [
+          24,
+          30,
+          36,
+          42,
+          48
+        ]
+      }
+    ],
+    "TheDaybreakChronicles": [
+      {
+        "statId": "dmg_normal_",
+        "values": [
+          10,
+          12.5,
+          15,
+          17.5,
+          20
+        ]
+      },
+      {
+        "statId": "dmg_skill_",
+        "values": [
+          10,
+          12.5,
+          15,
+          17.5,
+          20
+        ]
+      },
+      {
+        "statId": "dmg_burst_",
+        "values": [
+          10,
+          12.5,
+          15,
+          17.5,
+          20
+        ]
+      }
+    ]
+  }
+}

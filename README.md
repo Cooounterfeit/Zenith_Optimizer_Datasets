@@ -8,12 +8,43 @@ por URL; no los lleva dentro.
 
 ```
 < juego >/
-  catalog.json      objetos del juego: armas, sets, piezas, curvas de nivel
+  profile.json          receta de extraccion: de donde salen los datos y como se llaman
+  catalog.json          objetos del juego: armas, sets, piezas, curvas de nivel
   codex.<idioma>.json   textos: nombres, descripciones, pasivas
+  talents.json          multiplicadores de talento, con nombre y 15 niveles
+  constellations.json   constelaciones, por nivel
+  artifacts.json        sets con bonos 2pc/4pc y nombres de pieza
+  weapons.json          armas con ataque base, mainstat y refinamientos
 ```
 
 **Regla:** si un archivo crece cuando el juego publica contenido nuevo, va aquí y no en la
 plantilla.
+
+---
+
+## `profile.json`: cómo se regenera el dataset
+
+No es configuración de la app. Es la **receta**: qué URLs se piden y qué campo de la fuente
+corresponde a qué campo de Zenith. La usa `tools/extract-game-data.mjs`.
+
+```bash
+node tools/extract-game-data.mjs datasets/genshin/profile.json datasets/genshin
+```
+
+Vive aquí y no en el código de la app por una razón concreta: **quien mantiene un juego puede
+corregir su extracción en el mismo PR que el dato**. Si el perfil estuviera en el repositorio del
+código, arreglar un personaje mal extraído obligaría a tocar dos repositorios.
+
+Si la fuente cambia de forma —otra API, otro idioma, un campo renombrado— se corrige `profile.json`
+y se vuelve a correr. No hace falta tocar la app.
+
+| Sección | Qué declara |
+|---|---|
+| `source` | de dónde salen los datos y con qué licencia |
+| `fetch` | una URL por carpeta; debe devolver la lista completa |
+| `map` | qué campo de la fuente es qué campo de Zenith |
+
+**Un juego nuevo no necesita código**: escribe su `profile.json` y su carpeta.
 
 ---
 

@@ -39,7 +39,92 @@
         "burst": "3"
       },
       "passives": ["4", "5", "6"],
-      "constellations": true
+      "constellations": true,
+
+      "element": {
+        "Fire": "sel_pyro",
+        "Water": "sel_hydro",
+        "Electric": "sel_electro",
+        "Ice": "sel_cryo",
+        "Wind": "sel_anemo",
+        "Rock": "sel_geo",
+        "Grass": "sel_dendro"
+      },
+      "noElement": "sel_physical",
+
+      "physical": ["Eula", "Freminet", "Razor", "Xinyan"],
+
+      "growthRatio": {
+        "about": "stat90 = round(stat1 * ratio). Verificado sobre los 123 perfiles: 120/123 en HP, 122/123 en ATK, 121/123 en DEF dan el entero exacto; los 3 restantes se desvian 1 unidad por redondeo. La curva que pide la plantilla es `ratio - 1`. NO depende de la rareza ni del elemento: solo del tipo de curva que declara ambr.",
+        "GROW_CURVE_HP_S4": 11.926953323,
+        "GROW_CURVE_HP_S5": 12.845476107,
+        "GROW_CURVE_ATTACK_S4": 11.928134334,
+        "GROW_CURVE_ATTACK_S5": 12.845216323
+      },
+      "curveOf": {
+        "about": "Que curva de crecimiento usa cada estadistica. `def` no tiene curva propia en ambr: comparte la de HP en las 138 entradas.",
+        "hp": "hp",
+        "atk": "atk",
+        "def": "hp"
+      },
+
+      "weaponType": {
+        "WEAPON_SWORD_ONE_HAND": "wt_sword",
+        "WEAPON_CLAYMORE": "wt_claymore",
+        "WEAPON_POLE": "wt_polearm",
+        "WEAPON_BOW": "wt_bow",
+        "WEAPON_CATALYST": "wt_catalyst"
+      },
+
+      "ascension": {
+        "FIGHT_PROP_CRITICAL": "critRate_",
+        "FIGHT_PROP_CRITICAL_HURT": "critDMG_",
+        "FIGHT_PROP_CHARGE_EFFICIENCY": "enerRech_",
+        "FIGHT_PROP_ELEMENT_MASTERY": "eleMas",
+        "FIGHT_PROP_HP_PERCENT": "hp_",
+        "FIGHT_PROP_ATTACK_PERCENT": "atk_",
+        "FIGHT_PROP_DEFENSE_PERCENT": "def_",
+        "FIGHT_PROP_HEAL_ADD": "heal_",
+        "FIGHT_PROP_PHYSICAL_ADD_HURT": "physical_dmg_",
+        "FIGHT_PROP_FIRE_ADD_HURT": "pyro_dmg_",
+        "FIGHT_PROP_WATER_ADD_HURT": "hydro_dmg_",
+        "FIGHT_PROP_ELEC_ADD_HURT": "electro_dmg_",
+        "FIGHT_PROP_ICE_ADD_HURT": "cryo_dmg_",
+        "FIGHT_PROP_WIND_ADD_HURT": "anemo_dmg_",
+        "FIGHT_PROP_ROCK_ADD_HURT": "geo_dmg_",
+        "FIGHT_PROP_GRASS_ADD_HURT": "dendro_dmg_"
+      },
+
+      "baseStats": {
+        "critRate_": 5,
+        "critDMG_": 50,
+        "enerRech_": 100,
+        "eleMas": 0
+      },
+      "constants": {
+        "level": 1,
+        "constellation": 0,
+        "talent_auto": 1,
+        "talent_skill": 1,
+        "talent_burst": 1
+      },
+      "percentProps": [
+        "FIGHT_PROP_CRITICAL",
+        "FIGHT_PROP_CRITICAL_HURT",
+        "FIGHT_PROP_CHARGE_EFFICIENCY",
+        "FIGHT_PROP_HP_PERCENT",
+        "FIGHT_PROP_ATTACK_PERCENT",
+        "FIGHT_PROP_DEFENSE_PERCENT",
+        "FIGHT_PROP_HEAL_ADD",
+        "FIGHT_PROP_PHYSICAL_ADD_HURT",
+        "FIGHT_PROP_FIRE_ADD_HURT",
+        "FIGHT_PROP_WATER_ADD_HURT",
+        "FIGHT_PROP_ELEC_ADD_HURT",
+        "FIGHT_PROP_ICE_ADD_HURT",
+        "FIGHT_PROP_WIND_ADD_HURT",
+        "FIGHT_PROP_ROCK_ADD_HURT",
+        "FIGHT_PROP_GRASS_ADD_HURT"
+      ]
     },
     "weapons": {
       "name": "name",
@@ -51,6 +136,72 @@
       "name": "name",
       "rarity": "levelList",
       "bonuses": "affixList"
+    },
+    "codex": {
+      "about": "El texto largo que la plantilla NO lleva: constelaciones, pasivas, descripciones de arma y piezas de set.",
+      "title": "fetter.title",
+      "description": "fetter.detail",
+      "constellations": {
+        "source": "constellation",
+        "idPrefix": "constellation",
+        "kind": "constellation",
+        "rankFromKey": true
+      },
+      "passives": {
+        "source": "talent",
+        "keys": ["4", "5", "6"],
+        "idPrefix": "passive",
+        "kind": "passive"
+      },
+      "weapon": {
+        "name": "name",
+        "description": "description",
+        "passiveNameFromAffix": "name",
+        "passiveFromAffix": "upgrade"
+      },
+      "set": {
+        "name": "name",
+        "bonusesFromAffixList": true,
+        "piecesFrom": "suit",
+        "slots": {
+          "EQUIP_BRACER": "flower",
+          "EQUIP_NECKLACE": "plume",
+          "EQUIP_SHOES": "sands",
+          "EQUIP_RING": "goblet",
+          "EQUIP_DRESS": "circlet"
+        }
+      }
+    },
+    "catalog": {
+      "weaponEntryType": "weapon",
+      "weaponSlot": "weapon",
+      "artifactEntryType": "artifact",
+      "maxLevel": 90,
+      "baseAtk": "weaponAtk",
+      "weaponType": {
+        "Sword": "wt_sword",
+        "Claymore": "wt_claymore",
+        "Polearm": "wt_polearm",
+        "Bow": "wt_bow",
+        "Catalyst": "wt_catalyst"
+      },
+      "mainStat": {
+        "FIGHT_PROP_ATTACK_PERCENT": "atk_",
+        "FIGHT_PROP_HP_PERCENT": "hp_",
+        "FIGHT_PROP_DEFENSE_PERCENT": "def_",
+        "FIGHT_PROP_CRITICAL": "critRate_",
+        "FIGHT_PROP_CRITICAL_HURT": "critDMG_",
+        "FIGHT_PROP_CHARGE_EFFICIENCY": "enerRech_",
+        "FIGHT_PROP_ELEMENT_MASTERY": "eleMas",
+        "FIGHT_PROP_PHYSICAL_ADD_HURT": "physical_dmg_",
+        "FIGHT_PROP_FIRE_ADD_HURT": "pyro_dmg_",
+        "FIGHT_PROP_WATER_ADD_HURT": "hydro_dmg_",
+        "FIGHT_PROP_ELEC_ADD_HURT": "electro_dmg_",
+        "FIGHT_PROP_ICE_ADD_HURT": "cryo_dmg_",
+        "FIGHT_PROP_WIND_ADD_HURT": "anemo_dmg_",
+        "FIGHT_PROP_ROCK_ADD_HURT": "geo_dmg_",
+        "FIGHT_PROP_GRASS_ADD_HURT": "dendro_dmg_"
+      }
     }
   }
 }

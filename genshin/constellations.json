@@ -6,7 +6,7 @@
     "upstream": "Datamine del juego",
     "note": "Fuente UNICA. Verificada contra los 123 perfiles y las 252 armas del dataset anterior: coinciden al decimal. Se eligio sobre genshin-db porque da los stats base y las curvas de crecimiento directamente, cubre 279 armas frente a 255, incluye personajes recien salidos y responde mucho mas rapido."
   },
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "count": 136,
   "entries": [
     {

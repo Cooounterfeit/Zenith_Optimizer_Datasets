@@ -6,8 +6,8 @@
     "upstream": "Datamine del juego",
     "note": "Fuente UNICA. Verificada contra los 123 perfiles y las 252 armas del dataset anterior: coinciden al decimal. Se eligio sobre genshin-db porque da los stats base y las curvas de crecimiento directamente, cubre 279 armas frente a 255, incluye personajes recien salidos y responde mucho mas rapido."
   },
-  "generatedAt": "2026-12-03",
-  "count": 279,
+  "generatedAt": "2026-12-04",
+  "count": 253,
   "entries": [
     {
       "id": 11101,
@@ -16,6 +16,13 @@
       "type": "Sword",
       "baseAtk": 23.245,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -31,6 +38,13 @@
       "type": "Sword",
       "baseAtk": 32.93,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -46,6 +60,15 @@
       "type": "Sword",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.0766,
@@ -77,6 +100,15 @@
       "type": "Sword",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.102,
@@ -108,6 +140,15 @@
       "type": "Sword",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.063733,
@@ -139,6 +180,15 @@
       "type": "Sword",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 30.6,
@@ -170,6 +220,15 @@
       "type": "Sword",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.0766,
@@ -201,6 +260,15 @@
       "type": "Sword",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.113333,
@@ -232,6 +300,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -263,6 +340,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -294,6 +380,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -325,6 +420,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -356,6 +460,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -387,6 +500,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.075067,
@@ -418,6 +540,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -449,6 +580,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.08,
@@ -480,6 +620,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -511,6 +660,15 @@
       "type": "Sword",
       "baseAtk": 45.0687,
       "curveAtk": "GROW_CURVE_ATTACK_203",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 11.999988,
@@ -542,6 +700,15 @@
       "type": "Sword",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.0766,
@@ -561,6 +728,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -592,6 +768,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -623,6 +808,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.150133,
@@ -654,6 +848,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -673,6 +876,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -704,6 +916,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -735,6 +956,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -766,6 +996,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -797,6 +1036,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -828,6 +1076,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -859,6 +1116,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -890,6 +1156,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -921,6 +1196,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -952,6 +1236,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.150133,
@@ -983,6 +1276,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -1014,6 +1316,15 @@
       "type": "Sword",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -1045,6 +1356,15 @@
       "type": "Sword",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -1076,6 +1396,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -1107,6 +1436,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -1138,6 +1476,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -1169,6 +1516,15 @@
       "type": "Sword",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -1200,6 +1556,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.09,
@@ -1231,6 +1596,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.12,
@@ -1262,6 +1636,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 43.2,
@@ -1293,6 +1676,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -1324,6 +1716,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.096,
@@ -1355,6 +1756,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -1386,6 +1796,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -1417,6 +1836,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.144,
@@ -1448,6 +1876,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -1479,6 +1916,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -1510,6 +1956,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -1541,6 +1996,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -1572,6 +2036,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.18,
@@ -1603,6 +2076,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -1634,6 +2116,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -1665,6 +2156,15 @@
       "type": "Sword",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -1696,6 +2196,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -1727,6 +2236,15 @@
       "type": "Sword",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -1758,6 +2276,15 @@
       "type": "Sword",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -1789,6 +2316,13 @@
       "type": "Claymore",
       "baseAtk": 23.245,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -1804,6 +2338,13 @@
       "type": "Claymore",
       "baseAtk": 32.93,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -1819,6 +2360,15 @@
       "type": "Claymore",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.0766,
@@ -1850,6 +2400,15 @@
       "type": "Claymore",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 40.8,
@@ -1881,6 +2440,15 @@
       "type": "Claymore",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.0956,
@@ -1912,6 +2480,15 @@
       "type": "Claymore",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.0766,
@@ -1943,6 +2520,15 @@
       "type": "Claymore",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.0956,
@@ -1974,6 +2560,15 @@
       "type": "Claymore",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -2005,6 +2600,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -2036,6 +2640,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -2067,6 +2680,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -2098,6 +2720,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -2129,6 +2760,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -2160,6 +2800,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.1126,
@@ -2191,6 +2840,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -2222,6 +2880,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -2253,6 +2920,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -2284,6 +2960,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.075067,
@@ -2315,6 +3000,15 @@
       "type": "Claymore",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -2346,6 +3040,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -2377,6 +3080,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -2408,6 +3120,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -2439,6 +3160,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -2470,6 +3200,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 24,
@@ -2501,6 +3240,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.04,
@@ -2532,6 +3280,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -2563,6 +3320,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -2594,6 +3360,15 @@
       "type": "Claymore",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.12,
@@ -2625,6 +3400,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -2656,6 +3440,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -2687,6 +3480,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -2718,6 +3520,15 @@
       "type": "Claymore",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -2749,6 +3560,15 @@
       "type": "Claymore",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -2780,6 +3600,15 @@
       "type": "Claymore",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -2811,6 +3640,15 @@
       "type": "Claymore",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.08,
@@ -2842,6 +3680,15 @@
       "type": "Claymore",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -2873,6 +3720,15 @@
       "type": "Claymore",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.045,
@@ -2904,6 +3760,15 @@
       "type": "Claymore",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -2935,6 +3800,15 @@
       "type": "Claymore",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -2966,6 +3840,15 @@
       "type": "Claymore",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -2997,6 +3880,15 @@
       "type": "Claymore",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -3028,6 +3920,15 @@
       "type": "Claymore",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.024,
@@ -3059,6 +3960,15 @@
       "type": "Claymore",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.024,
@@ -3090,6 +4000,15 @@
       "type": "Claymore",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -3121,6 +4040,15 @@
       "type": "Claymore",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -3152,6 +4080,13 @@
       "type": "Polearm",
       "baseAtk": 23.245,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -3167,6 +4102,13 @@
       "type": "Polearm",
       "baseAtk": 32.93,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -3182,6 +4124,15 @@
       "type": "Polearm",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.051,
@@ -3213,6 +4164,15 @@
       "type": "Polearm",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.051067,
@@ -3244,6 +4204,15 @@
       "type": "Polearm",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.102133,
@@ -3275,6 +4244,15 @@
       "type": "Polearm",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 48,
@@ -3306,6 +4284,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -3337,6 +4324,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.075067,
@@ -3368,6 +4364,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -3399,6 +4404,15 @@
       "type": "Polearm",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.08,
@@ -3430,6 +4444,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -3461,6 +4484,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -3492,6 +4524,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -3523,6 +4564,15 @@
       "type": "Polearm",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.150133,
@@ -3554,6 +4604,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 24,
@@ -3585,6 +4644,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -3616,6 +4684,15 @@
       "type": "Polearm",
       "baseAtk": 45.0687,
       "curveAtk": "GROW_CURVE_ATTACK_203",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.03,
@@ -3647,6 +4724,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 24,
@@ -3678,6 +4764,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -3709,6 +4804,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -3740,6 +4844,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.06,
@@ -3771,6 +4884,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -3802,6 +4924,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -3833,6 +4964,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -3864,6 +5004,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.1126,
@@ -3895,6 +5044,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -3926,6 +5084,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -3957,6 +5124,15 @@
       "type": "Polearm",
       "baseAtk": 45.0687,
       "curveAtk": "GROW_CURVE_ATTACK_203",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.02,
@@ -3988,6 +5164,15 @@
       "type": "Polearm",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -4019,6 +5204,15 @@
       "type": "Polearm",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 24,
@@ -4050,6 +5244,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -4081,6 +5284,15 @@
       "type": "Polearm",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.08,
@@ -4112,6 +5324,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -4143,6 +5364,15 @@
       "type": "Polearm",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -4174,6 +5404,15 @@
       "type": "Polearm",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.036,
@@ -4205,6 +5444,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.12,
@@ -4236,6 +5484,15 @@
       "type": "Polearm",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.096,
@@ -4267,6 +5524,15 @@
       "type": "Polearm",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -4298,6 +5564,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -4329,6 +5604,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -4360,6 +5644,15 @@
       "type": "Polearm",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -4391,6 +5684,15 @@
       "type": "Polearm",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -4422,6 +5724,15 @@
       "type": "Polearm",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -4453,6 +5764,13 @@
       "type": "Catalyst",
       "baseAtk": 23.245,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -4468,6 +5786,13 @@
       "type": "Catalyst",
       "baseAtk": 32.93,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -4483,6 +5808,15 @@
       "type": "Catalyst",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 40.8,
@@ -4514,6 +5848,15 @@
       "type": "Catalyst",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.0766,
@@ -4545,6 +5888,15 @@
       "type": "Catalyst",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.085,
@@ -4576,6 +5928,15 @@
       "type": "Catalyst",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 20.4,
@@ -4607,6 +5968,15 @@
       "type": "Catalyst",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.034,
@@ -4638,6 +6008,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -4669,6 +6048,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -4700,6 +6088,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 48,
@@ -4731,6 +6128,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -4762,6 +6168,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -4793,6 +6208,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -4824,6 +6248,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 24,
@@ -4855,6 +6288,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -4886,6 +6328,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -4917,6 +6368,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -4948,6 +6408,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -4979,6 +6448,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -5010,6 +6488,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -5041,6 +6528,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -5072,6 +6568,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -5103,6 +6608,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -5134,6 +6648,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.08,
@@ -5165,6 +6688,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -5196,6 +6728,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -5227,6 +6768,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -5258,6 +6808,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -5289,6 +6848,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -5320,6 +6888,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -5351,6 +6928,15 @@
       "type": "Catalyst",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 48,
@@ -5382,6 +6968,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -5413,6 +7008,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -5444,6 +7048,15 @@
       "type": "Catalyst",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -5475,6 +7088,15 @@
       "type": "Catalyst",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.12,
@@ -5506,6 +7128,15 @@
       "type": "Catalyst",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.072,
@@ -5537,6 +7168,15 @@
       "type": "Catalyst",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -5568,6 +7208,15 @@
       "type": "Catalyst",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -5599,6 +7248,15 @@
       "type": "Catalyst",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.108,
@@ -5630,6 +7288,15 @@
       "type": "Catalyst",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.108,
@@ -5661,6 +7328,15 @@
       "type": "Catalyst",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -5692,6 +7368,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 57.6,
@@ -5723,6 +7408,15 @@
       "type": "Catalyst",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -5754,6 +7448,15 @@
       "type": "Catalyst",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -5785,6 +7488,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -5816,6 +7528,15 @@
       "type": "Catalyst",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.036,
@@ -5847,6 +7568,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -5878,6 +7608,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 57.6,
@@ -5909,6 +7648,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 57.6,
@@ -5940,6 +7688,15 @@
       "type": "Catalyst",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -5971,6 +7728,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 57.6,
@@ -6002,6 +7768,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -6033,6 +7808,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -6064,6 +7848,15 @@
       "type": "Catalyst",
       "baseAtk": 49.1377,
       "curveAtk": "GROW_CURVE_ATTACK_303",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.036,
@@ -6095,6 +7888,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.144,
@@ -6126,6 +7928,15 @@
       "type": "Catalyst",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -6157,6 +7968,13 @@
       "type": "Bow",
       "baseAtk": 23.245,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -6172,6 +7990,13 @@
       "type": "Bow",
       "baseAtk": 32.93,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        11.7,
+        23.3,
+        35,
+        46.7
+      ],
       "mainStat": {
         "type": null,
         "value": null,
@@ -6187,6 +8012,15 @@
       "type": "Bow",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 20.4,
@@ -6218,6 +8052,15 @@
       "type": "Bow",
       "baseAtk": 38.7413,
       "curveAtk": "GROW_CURVE_ATTACK_101",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.102,
@@ -6249,6 +8092,15 @@
       "type": "Bow",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.102133,
@@ -6280,6 +8132,15 @@
       "type": "Bow",
       "baseAtk": 37.6075,
       "curveAtk": "GROW_CURVE_ATTACK_104",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.068,
@@ -6311,6 +8172,15 @@
       "type": "Bow",
       "baseAtk": 39.8751,
       "curveAtk": "GROW_CURVE_ATTACK_102",
+      "baseAtkAscension": [
+        0,
+        19.5,
+        38.9,
+        58.4,
+        77.8,
+        97.3,
+        116.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.068,
@@ -6342,6 +8212,15 @@
       "type": "Bow",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -6373,6 +8252,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -6404,6 +8292,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -6435,6 +8332,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -6466,6 +8372,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -6497,6 +8412,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -6528,6 +8452,15 @@
       "type": "Bow",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.150133,
@@ -6559,6 +8492,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.08,
@@ -6590,6 +8532,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -6621,6 +8572,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -6652,6 +8612,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.066667,
@@ -6683,6 +8652,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_PHYSICAL_ADD_HURT",
         "value": 0.1126,
@@ -6714,6 +8692,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -6745,6 +8732,15 @@
       "type": "Bow",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -6776,6 +8772,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -6795,6 +8800,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -6826,6 +8840,15 @@
       "type": "Bow",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.12,
@@ -6857,6 +8880,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -6888,6 +8920,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -6919,6 +8960,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.04,
@@ -6950,6 +9000,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -6981,6 +9040,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ELEMENT_MASTERY",
         "value": 36,
@@ -7012,6 +9080,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -7043,6 +9120,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.09,
@@ -7074,6 +9160,15 @@
       "type": "Bow",
       "baseAtk": 43.7349,
       "curveAtk": "GROW_CURVE_ATTACK_202",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.06,
@@ -7105,6 +9200,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.09,
@@ -7136,6 +9240,15 @@
       "type": "Bow",
       "baseAtk": 41.0671,
       "curveAtk": "GROW_CURVE_ATTACK_204",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.133333,
@@ -7167,6 +9280,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.1,
@@ -7198,6 +9320,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -7229,6 +9360,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_DEFENSE_PERCENT",
         "value": 0.1126,
@@ -7260,6 +9400,15 @@
       "type": "Bow",
       "baseAtk": 42.401,
       "curveAtk": "GROW_CURVE_ATTACK_201",
+      "baseAtkAscension": [
+        0,
+        25.9,
+        51.9,
+        77.8,
+        103.7,
+        129.7,
+        155.6
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.06,
@@ -7291,6 +9440,15 @@
       "type": "Bow",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.048,
@@ -7322,6 +9480,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_ATTACK_PERCENT",
         "value": 0.108,
@@ -7353,6 +9520,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CHARGE_EFFICIENCY",
         "value": 0.12,
@@ -7384,6 +9560,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.072,
@@ -7415,6 +9600,15 @@
       "type": "Bow",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -7446,6 +9640,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -7477,6 +9680,15 @@
       "type": "Bow",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL",
         "value": 0.096,
@@ -7508,6 +9720,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -7539,6 +9760,15 @@
       "type": "Bow",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_HP_PERCENT",
         "value": 0.144,
@@ -7570,6 +9800,15 @@
       "type": "Bow",
       "baseAtk": 45.9364,
       "curveAtk": "GROW_CURVE_ATTACK_301",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.144,
@@ -7601,6 +9840,15 @@
       "type": "Bow",
       "baseAtk": 47.537,
       "curveAtk": "GROW_CURVE_ATTACK_302",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.096,
@@ -7632,6 +9880,15 @@
       "type": "Bow",
       "baseAtk": 44.3358,
       "curveAtk": "GROW_CURVE_ATTACK_304",
+      "baseAtkAscension": [
+        0,
+        31.1,
+        62.2,
+        93.4,
+        124.5,
+        155.6,
+        186.7
+      ],
       "mainStat": {
         "type": "FIGHT_PROP_CRITICAL_HURT",
         "value": 0.192,
@@ -7655,396 +9912,6 @@
           "description": "Increase DEF by <color=#99FFFFFF>32%</color>. When the equipping character's Elemental Skill or Lunar-Crystallize attacks hit opponents, gain the Frost Fae's Favor effect for 6s: Geo DMG inflicted by the equipping character increases by <color=#99FFFFFF>80%</color>, Lunar-Crystallize Reaction DMG increases by <color=#99FFFFFF>80%</color>. While this effect is active, if there are Moondrifts near the equipping character, all other nearby party members will gain the Frost Fae's Mischief effect: Geo DMG dealt increases by <color=#99FFFFFF>40%</color> and Lunar-Crystallize Reaction DMG increases by <color=#99FFFFFF>40%</color>. This effect can be triggered even when the equipping character is off-field."
         }
       }
-    },
-    {
-      "id": 310001,
-      "name": "Serpent Devourer",
-      "rarity": 4,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 310002,
-      "name": "Serpent Devourer - Sublimation",
-      "rarity": 5,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 310003,
-      "name": "Golden Bough of Nemorensis",
-      "rarity": 4,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 310004,
-      "name": "Golden Bough of Nemorensis - Sublimation",
-      "rarity": 5,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 320001,
-      "name": "Ardent Storm",
-      "rarity": 4,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 320002,
-      "name": "Ardent Storm - Sublimation",
-      "rarity": 5,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 320003,
-      "name": "Silver Radiance of Gradlon",
-      "rarity": 4,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 320004,
-      "name": "Silver Radiance of Gradlon - Sublimation",
-      "rarity": 5,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 330001,
-      "name": "Shattered Moon",
-      "rarity": 4,
-      "type": "Polearm",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 330002,
-      "name": "Shattered Moon - Sublimation",
-      "rarity": 5,
-      "type": "Polearm",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 330003,
-      "name": "Starlight of Fylkir",
-      "rarity": 4,
-      "type": "Polearm",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 330004,
-      "name": "Starlight of Fylkir - Sublimation",
-      "rarity": 5,
-      "type": "Polearm",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 340001,
-      "name": "Hallowed Fetters",
-      "rarity": 4,
-      "type": "Catalyst",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 340002,
-      "name": "Hallowed Fetters - Sublimation",
-      "rarity": 5,
-      "type": "Catalyst",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 340003,
-      "name": "Dawnstar of Shahar",
-      "rarity": 4,
-      "type": "Catalyst",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 340004,
-      "name": "Dawnstar of Shahar - Sublimation",
-      "rarity": 5,
-      "type": "Catalyst",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 350001,
-      "name": "Starpiercer",
-      "rarity": 4,
-      "type": "Bow",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 350002,
-      "name": "Starpiercer - Sublimation",
-      "rarity": 5,
-      "type": "Bow",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 350003,
-      "name": "Yayu",
-      "rarity": 4,
-      "type": "Bow",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 350004,
-      "name": "Yayu - Sublimation",
-      "rarity": 5,
-      "type": "Bow",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 380001,
-      "name": "Phantasmal Gift: Star Omen",
-      "rarity": 4,
-      "type": "Catalyst",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 380002,
-      "name": "Super Awesome Magic Key",
-      "rarity": 4,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 380003,
-      "name": "A Touch of Frost in Scorching Summer!",
-      "rarity": 4,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 390001,
-      "name": "Unbreakable: Durandarte",
-      "rarity": 4,
-      "type": "Claymore",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 390002,
-      "name": "Exaiphanes Blade",
-      "rarity": 4,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
-    },
-    {
-      "id": 390003,
-      "name": "Exaiphanes Blade",
-      "rarity": 4,
-      "type": "Sword",
-      "baseAtk": null,
-      "curveAtk": null,
-      "mainStat": {
-        "type": null,
-        "value": null,
-        "curve": null
-      },
-      "effectName": "",
-      "refinements": {}
     }
   ]
 }
