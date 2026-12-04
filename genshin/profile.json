@@ -177,6 +177,10 @@
       "weaponSlot": "weapon",
       "artifactEntryType": "artifact",
       "maxLevel": 90,
+      "setSlots": {
+        "about": "Un conjunto no tiene slot propio: se reparte en cinco. El catalogo exige uno, asi que se declara el primero, que es el que la plantilla usa como representante.",
+        "flower": "flower"
+      },
       "baseAtk": "weaponAtk",
       "weaponType": {
         "Sword": "wt_sword",
